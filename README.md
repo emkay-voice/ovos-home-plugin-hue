@@ -1,4 +1,4 @@
-# ovos-home-plugin-hue
+# <img src='icon.png' card_color='#0B1F44' width='50' height='50' style='vertical-align:bottom'/> ovos-home-plugin-hue
 
 A [Philips Hue](https://www.philips-hue.com) bridge as one brand of the one home for OpenVoiceOS, [ovos-PHAL-plugin-home](https://github.com/emkay-voice/ovos-PHAL-plugin-home): Hue lights, rooms, scenes, motion and contact sensors and switches.
 
@@ -38,3 +38,5 @@ Against the bridge's resources as aiohue gives them, in the tests – not yet ag
 ## License
 
 Apache-2.0. Made by [emkay-voice](https://github.com/emkay-voice), maintained by Andreas Lorensen.
+
+The Philips Hue logo is a trademark of Signify. It is shown only to say what this plugin works with, taken from [Home Assistant's brands](https://github.com/home-assistant/brands); this plugin is not made or endorsed by them.

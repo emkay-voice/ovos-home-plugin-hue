@@ -28,6 +28,7 @@ Homepage = "https://github.com/emkay-voice/ovos-home-plugin-hue"
 Issues = "https://github.com/emkay-voice/ovos-home-plugin-hue/issues"
 Contract = "https://github.com/emkay-voice/ovos-PHAL-plugin-home/blob/main/SPEC.md"
 Emkay = "https://github.com/emkay-voice/emkay"
+Icon = "https://raw.githubusercontent.com/emkay-voice/ovos-home-plugin-hue/main/icon.png"
 
 [project.entry-points."opm.home"]
 hue = "ovos_home_plugin_hue:HueBrand"
