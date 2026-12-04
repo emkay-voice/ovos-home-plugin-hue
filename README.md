@@ -37,4 +37,4 @@ Against the bridge's resources as aiohue gives them, in the tests – not yet ag
 
 ## License
 
-Apache-2.0
+Apache-2.0. Made by [emkay-voice](https://github.com/emkay-voice), maintained by Andreas Lorensen.
