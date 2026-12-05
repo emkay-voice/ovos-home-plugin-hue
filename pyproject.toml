@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "ovos-home-plugin-hue"
-version = "0.1.0a1"
+version = "0.1.0"
 description = "Philips Hue as a brand of ovos-PHAL-plugin-home: Hue lights, rooms, scenes, sensors and switches in the one home, over the bridge's own local API - paired with the bridge's button, all in the house. Made for Emkay."
 readme = "README.md"
 license = {text = "Apache-2.0"}
@@ -18,7 +18,7 @@ classifiers = [
     "Programming Language :: Python :: 3",
     "Topic :: Home Automation",
 ]
-dependencies = ["ovos-PHAL-plugin-home>=0.1.0a2", "aiohue>=4.7", "zeroconf"]
+dependencies = ["ovos-PHAL-plugin-home>=0.1.0", "aiohue>=4.7", "zeroconf"]
 
 [project.optional-dependencies]
 test = ["pytest"]
