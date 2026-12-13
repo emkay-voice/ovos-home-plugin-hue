@@ -35,6 +35,10 @@ In the control panel's page **Home**, under Brands: **Find and pair**, then pres
 
 Against the bridge's resources as aiohue gives them, in the tests – not yet against a bridge of our own. Reports from real bridges are very welcome in the issues.
 
+## Questions and ideas
+
+Ask, share an idea or show what you made in [Smart home](https://github.com/orgs/emkay-voice/discussions/categories/smart-home) in Emkay's discussions – reading needs no account. Something that doesn't work goes in this repo's [issues](https://github.com/emkay-voice/ovos-home-plugin-hue/issues).
+
 ## License
 
 Apache-2.0. Made by [emkay-voice](https://github.com/emkay-voice), maintained by Andreas Lorensen.
